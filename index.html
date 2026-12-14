@@ -246,6 +246,8 @@
     .slide:not(#hero) .inner{max-width:min(1280px,calc(100% - 2*var(--laneF,0px)))}
     /* photos stay full-bleed edge to edge (Callie 13 Dec); the flying object slips BEHIND them */
     .shot .frame{z-index:40}
+    /* the photo slides must not form their own stacking layer, or the frame cannot rise above the cardinal */
+    .slide.shot{z-index:auto}
   }
   @media (max-width:899px){#lhome{display:none}#leaffx{display:none}}
   .iglink{color:inherit;text-decoration:underline;text-underline-offset:3px}
